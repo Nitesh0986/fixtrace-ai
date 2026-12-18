@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070c17;
+    color: #f4f7fc;
+    font-family: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "Space Grotesk", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.command-grid-bg {
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(53, 214, 197, 0.06), transparent 36%),
+    radial-gradient(circle at 85% 0%, rgba(77, 141, 255, 0.05), transparent 32%);
+}
+
+/* Custom sleek scrollbars for control center */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #24324a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #35d6c5;
+}
+
+/* Leaflet dark control overrides */
+.leaflet-container {
+  background: #080d18 !important;
+  font-family: "Inter", sans-serif !important;
+}
+
+.leaflet-tile-pane {
+  filter: invert(92%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(75%);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #151f30 !important;
+  color: #f4f7fc !important;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5) !important;
+}

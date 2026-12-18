@@ -1,0 +1,53 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: fixtrace-db
+    environment:
+      POSTGRES_DB: fixtrace
+      POSTGRES_USER: fixtrace
+      POSTGRES_PASSWORD: fixtrace_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fixtrace -d fixtrace"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: fixtrace-backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://fixtrace:fixtrace_dev_password@db:5432/fixtrace
+      SECRET_KEY: dev-docker-secret-key-change-in-production
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000
+      STORAGE_BACKEND: local
+      UPLOAD_DIR: /app/uploads
+      ENABLE_YOLO: "true"
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./ai:/ai
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: fixtrace-frontend
+    environment:
+      VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

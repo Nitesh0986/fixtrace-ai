@@ -1,0 +1,25 @@
+# FIXTRACE Ultralytics YOLO Training Configuration
+model_architecture: yolov8s.pt
+model_version: "0.1.0-india-road-candidate"
+dataset_dir: ai/datasets/prepared
+dataset_yaml: ai/datasets/prepared/dataset.yaml
+output_dir: ai/runs/train
+export_weights_path: ai/models/fixtrace_india_roads.pt
+registry_path: ai/models/model_registry.json
+
+# Hyperparameters
+imgsz: 640
+batch: 16
+epochs: 50
+patience: 15
+seed: 42
+device: "cpu" # Change to "0" for NVIDIA CUDA GPU
+workers: 4
+optimizer: AdamW
+lr0: 0.001
+cos_lr: true
+
+# Validation & Provenance Metadata
+dataset_source: "Unconfigured (supply prepared dataset before training)"
+validated_on_real_indian_roads: false
+notes: "Training is only valid when dataset_dir contains human-verified Indian road bounding boxes across classes 0..7."

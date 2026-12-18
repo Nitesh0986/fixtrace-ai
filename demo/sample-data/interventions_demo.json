@@ -1,0 +1,158 @@
+[
+  {
+    "code": "INT-001",
+    "title": "Install 40 km/h Speed-Limit Sign \u2014 Madurantakam School Approach",
+    "type": "speed_limit_sign",
+    "status": "implemented",
+    "verification_status": "verified_visually",
+    "location": {
+      "name": "NH-32 Madurantakam Village Approach",
+      "lat": 12.5094,
+      "lon": 79.8851
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-002",
+    "title": "Transverse Rumble Strips \u2014 Thiruporur Rural Junction",
+    "type": "rumble_strips",
+    "status": "implemented",
+    "verification_status": "verified_visually",
+    "location": {
+      "name": "OMR Thiruporur Bypass Junction",
+      "lat": 12.7248,
+      "lon": 80.1869
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-003",
+    "title": "Sharp Curve Chevron Signs \u2014 Pallikonda Ghat Bend",
+    "type": "chevron_sign",
+    "status": "maintenance_required",
+    "verification_status": "damaged",
+    "location": {
+      "name": "NH-48 Pallikonda Curve KM-142",
+      "lat": 12.9052,
+      "lon": 78.9513
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-004",
+    "title": "Pedestrian Zebra Crossing \u2014 Tambaram Market Spine",
+    "type": "pedestrian_crossing",
+    "status": "implemented",
+    "verification_status": "verified_visually",
+    "location": {
+      "name": "GST Road Tambaram Sanatorium Crossing",
+      "lat": 12.9372,
+      "lon": 80.1328
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-005",
+    "title": "W-Beam Crash Barrier \u2014 Melmaruvathur Embankment",
+    "type": "crash_barrier",
+    "status": "under_inspection",
+    "verification_status": "requires_human_inspection",
+    "location": {
+      "name": "NH-32 Melmaruvathur Bridge Approach",
+      "lat": 12.4316,
+      "lon": 79.8255
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-006",
+    "title": "Thermoplastic Edge & Centerline Markings \u2014 Tindivanam Rural Link",
+    "type": "road_markings",
+    "status": "implemented",
+    "verification_status": "verified_visually",
+    "location": {
+      "name": "Tindivanam - Gingee Rural Corridor KM-18",
+      "lat": 12.2389,
+      "lon": 79.6498
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-007",
+    "title": "LED Street Lighting \u2014 Sriperumbudur Industrial Crossing",
+    "type": "streetlight",
+    "status": "under_inspection",
+    "verification_status": "partially_verified",
+    "location": {
+      "name": "NH-48 Sriperumbudur SIPCOT Junction",
+      "lat": 12.9675,
+      "lon": 79.9419
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-008",
+    "title": "School Ahead Warning Sign \u2014 Uthiramerur Village Road",
+    "type": "warning_sign",
+    "status": "maintenance_required",
+    "verification_status": "damaged",
+    "location": {
+      "name": "Uthiramerur - Walajabad Rural Link KM-6",
+      "lat": 12.6156,
+      "lon": 79.7544
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-009",
+    "title": "Speed-Limit 50 Sign \u2014 Chengalpattu Bypass Merge",
+    "type": "speed_limit_sign",
+    "status": "planned",
+    "verification_status": "pending_verification",
+    "location": {
+      "name": "NH-32 Chengalpattu Bypass North Merge",
+      "lat": 12.6921,
+      "lon": 79.9762
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-010",
+    "title": "Crash Barrier Repair \u2014 Mahabalipuram ECR Bend",
+    "type": "crash_barrier",
+    "status": "maintenance_required",
+    "verification_status": "damaged",
+    "location": {
+      "name": "ECR Mahabalipuram Coastal Curve KM-51",
+      "lat": 12.6269,
+      "lon": 80.1927
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-011",
+    "title": "Rumble Strips \u2014 Mamandur Rural Bus Stop",
+    "type": "rumble_strips",
+    "status": "maintenance_required",
+    "verification_status": "partially_verified",
+    "location": {
+      "name": "NH-32 Mamandur Bus Bay Approach",
+      "lat": 12.6012,
+      "lon": 79.9295
+    },
+    "is_demo": true
+  },
+  {
+    "code": "INT-012",
+    "title": "Pedestrian Crossing \u2014 Guduvanchery Railway Approach",
+    "type": "pedestrian_crossing",
+    "status": "in_progress",
+    "verification_status": "pending_verification",
+    "location": {
+      "name": "Guduvanchery Station Feeder Road",
+      "lat": 12.8453,
+      "lon": 80.0604
+    },
+    "is_demo": true
+  }
+]
